@@ -46,7 +46,7 @@ $$\color{#8454E2}{\text{୨୧\ 𝒂𝒃𝒐𝒖𝒕\ 𝒆𝒊𝒌𝒐\ .ᐟ\ �
 <details>
 <summary>
 
-$$\color{#DC8ED3}{\text{୨୧\ 𝑲𝑰𝑵𝑺\ !!\ ୨୧}}$$
+$$\color{#B9A7E8}{\text{୨୧\ 𝑲𝑰𝑵𝑺\ !!\ ୨୧}}$$
 
 </summary>
 
