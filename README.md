@@ -20,12 +20,7 @@
 
 $$\color{#DC8DFE}{⊹₊⌒╲‿̩͙╲⊱·✦·⊰╱‿̩͙╱⌒₊⊹}$$
 
-<br><br>
- <img width=500 height=200 alt=gif src="https://media1.tenor.com/m/4wgnwIQo3cYAAAAd/cyrene-cyrene-honkai-star-rail.gif" width="300">
- <details>
-<summary>
-
-<img width="1280" height="1280" alt="Image" src="https://github.com/user-attachments/assets/79749dc6-a56c-4dbc-abf8-8527771ae36e" />
+<img width="1280" height="1280" alt="Image" src="https://github.com/user-attachments/assets/b7857279-3af9-475f-8c59-7ab2628dbcbc" />
 
 </p>
 </details>
