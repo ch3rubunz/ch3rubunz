@@ -8,13 +8,7 @@
 ⠀⠈⠉⣿⣀⣾⠟⠛⠋⠁
 ⠀⠀⠀⠘⠛⠁⠀⠀⠀⠀
  
-$$\color{#8454E2}{\huge\mathcal{ ˚₊‧\ ℰ𝒾𝓀ℴ\ ‧₊˚}}$$
-
-</div>
-
-<img width="736" height="552" alt="Image" src="https://github.com/user-attachments/assets/0a4de2af-95b4-413f-8e2a-7ad28761749e" />
-
-$$\color{#DC8ED3}{⊹₊˚‧︵‿₊⊱·✶·⊰₊‿︵‧˚₊⊹}$$
+<img width="1280" height="1280" alt="Image" src="https://github.com/user-attachments/assets/0af70d6a-b5e3-487b-b882-82c78d6d0c90" />
 
 <div align="center">
 
