@@ -128,7 +128,7 @@ $$\color{#B8A9E8}{\text{˚₊‧ 𝒃𝒓𝒊𝒈𝒉𝒕𝒆𝒓\ 𝒅𝒂𝒚�
 
 <p align="center">
 
-[𝕹](https://github.com/MOON-WALKR) ── [𝕹](https://github.com/Verityyys) ── [𝕶](https://github.com/4lamort) ── [𝕬](https://github.com/BALDURSGATE-3) ── [𝔐](https://github.com/Miminaki)
+[𝕹](https://github.com/MOON-WALKR) ── [𝕹](https://github.com/Nerditotski) ── [𝕶](https://github.com/4lamort) ── [𝕬](https://github.com/BALDURSGATE-3) ── [𝔐](https://github.com/Miminaki)
 
 <br>
 
