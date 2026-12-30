@@ -16,6 +16,6 @@
 
 <div align="center">
   
-  <img width="448" height="352" alt="giphy" src="https://github.com/user-attachments/assets/c37dece6-3289-4784-a5c5-c6ded481a47c" />
+ <img width="400" height="100" alt="giphy" src="https://github.com/user-attachments/assets/98ca652c-eead-4108-b8bd-184eabfaa5a7" />
 
   <img width="1000" height="350" alt="Untitled2_20261230165626" src="https://github.com/user-attachments/assets/9b04a013-fb1c-4286-9cd2-786169cddcaf" />
