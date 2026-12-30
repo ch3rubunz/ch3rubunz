@@ -4,4 +4,4 @@
 
 <div align="center">
 
-![](https://komarev.com/ghpvc/?username=ch3rubunz&abbreviated=true&label=୨୧&color=DC8ED3)
+![](https://komarev.com/ghpvc/?username=ch3rubunz&abbreviated=true&label=୨୧&color=FB3799)
